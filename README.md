@@ -129,16 +129,3 @@ python -m pytest tests/test_data_quality.py -v
   - **Cuellos de botella identificados:** `LIN-CARDA-01` (`OEE 78.51%`, `MTBF 110.19 h`) y `LIN-PUNZ-01` (`OEE 79.31%`, `MTTR 3.69 h`).
 
 ---
-
-## 7. Vistas del Cuadro de Mando (Power BI)
-
-> Añade las capturas exportadas desde Power BI Desktop en `docs/img/` para visualizar las 3 páginas del informe:
-
-### Página 1 — Dirección Operativa & OEE
-![Página 1: Dirección Operativa y OEE](docs/img/01_direccion_oee.png)
-
-### Página 2 — Fiabilidad de Activos & Mantenimiento GMAO
-![Página 2: Fiabilidad GMAO, MTBF y MTTR](docs/img/02_gmao_fiabilidad.png)
-
-### Página 3 — Calidad, Mermas & Visión Artificial en Línea
-![Página 3: Calidad, Coste de Merma y Visión Artificial](docs/img/03_calidad_mermas_vision.png)
