@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/*.pbi/
+~$*.xlsx
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.vscode/
+.gemini/

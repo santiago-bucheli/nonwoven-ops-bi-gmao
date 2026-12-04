@@ -1,0 +1,398 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p2_table_ordenes_vision",
+  "position": {
+    "x": 648,
+    "y": 216,
+    "z": 500,
+    "height": 484,
+    "width": 612,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_calidad_sin_doble_conteo"
+                    }
+                  },
+                  "Property": "fecha"
+                }
+              },
+              "queryRef": "vw_calidad_sin_doble_conteo.fecha",
+              "nativeQueryRef": "fecha",
+              "displayName": "Fecha"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_calidad_sin_doble_conteo"
+                    }
+                  },
+                  "Property": "id_of"
+                }
+              },
+              "queryRef": "vw_calidad_sin_doble_conteo.id_of",
+              "nativeQueryRef": "id_of",
+              "displayName": "Orden de Fabricación"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clean_maestros_maquinas"
+                    }
+                  },
+                  "Property": "nombre_maquina"
+                }
+              },
+              "queryRef": "clean_maestros_maquinas.nombre_maquina",
+              "nativeQueryRef": "nombre_maquina",
+              "displayName": "Máquina / Línea"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clean_maestros_productos"
+                    }
+                  },
+                  "Property": "cod_producto"
+                }
+              },
+              "queryRef": "clean_maestros_productos.cod_producto",
+              "nativeQueryRef": "cod_producto",
+              "displayName": "Referencia"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_calidad_sin_doble_conteo"
+                        }
+                      },
+                      "Property": "cantidad_buena"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_calidad_sin_doble_conteo.cantidad_buena)",
+              "nativeQueryRef": "Producción Conforme (m²)",
+              "displayName": "Producción Conforme (m²)"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_calidad_sin_doble_conteo"
+                        }
+                      },
+                      "Property": "merma_scrap"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_calidad_sin_doble_conteo.merma_scrap)",
+              "nativeQueryRef": "Merma (m²)",
+              "displayName": "Merma (m²)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas_KPI"
+                    }
+                  },
+                  "Property": "Alertas Vision Artificial"
+                }
+              },
+              "queryRef": "_Medidas_KPI.Alertas Vision Artificial",
+              "nativeQueryRef": "Alertas Vision Artificial",
+              "displayName": "Alertas Visión Artificial"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C2410C'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle de Órdenes de Fabricación y Alertas de Visión Artificial en Línea'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Producción conforme, merma y avisos automáticos consolidados sin doble conteo'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#64748B'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a504b6ae69d5301c3ecc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_calidad_sin_doble_conteo"
+              }
+            },
+            "Property": "fecha"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6f214561214e9f4556b5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_calidad_sin_doble_conteo"
+              }
+            },
+            "Property": "id_of"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7410269d02f834950c2c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "clean_maestros_maquinas"
+              }
+            },
+            "Property": "nombre_maquina"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "93bee2bd0ba09e4a1698",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "clean_maestros_productos"
+              }
+            },
+            "Property": "cod_producto"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5a5d386a92e5ce06f73b",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_calidad_sin_doble_conteo"
+                  }
+                },
+                "Property": "cantidad_buena"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9448b688a2605b0f6be0",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_calidad_sin_doble_conteo"
+                  }
+                },
+                "Property": "merma_scrap"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f38649bf856fceb01be9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Medidas_KPI"
+              }
+            },
+            "Property": "Alertas Vision Artificial"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

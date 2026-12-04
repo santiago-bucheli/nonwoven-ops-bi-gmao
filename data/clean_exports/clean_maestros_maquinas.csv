@@ -1,0 +1,6 @@
+﻿cod_maquina,nombre_maquina,seccion,velocidad_nominal_hora,coste_horario_eur,criticidad
+LIN-CARDA-01,Carda Principal,Formación de Napa,420.0,185.0,Crítica
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,360.0,160.0,Crítica
+LIN-TERM-01,Horno Termofijado,Consolidación Térmica,390.0,210.0,Alta
+LIN-CORT-01,Cortadora Paneles,Conversión y Corte,480.0,115.0,Media
+LIN-LAM-01,Laminadora Aluminio/Velo,Acabado Técnico,310.0,145.0,Alta

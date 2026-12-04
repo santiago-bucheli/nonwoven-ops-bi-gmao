@@ -1,0 +1,65 @@
+table clean_maestros_maquinas
+	lineageTag: 9edd8ec6-231c-4fe9-ada3-91e5fafc2906
+
+	column cod_maquina
+		dataType: string
+		lineageTag: 717fe42e-86cb-46f7-9963-20aff9963968
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_maquina
+		dataType: string
+		lineageTag: 92ec969c-c8ef-4549-b43f-5e0c64dfeb94
+		summarizeBy: none
+		sourceColumn: nombre_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column seccion
+		dataType: string
+		lineageTag: 5a799144-c685-4c08-b479-e0342ae53471
+		summarizeBy: none
+		sourceColumn: seccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column velocidad_nominal_hora
+		dataType: double
+		formatString: 0
+		lineageTag: c601e3ab-1494-47c2-943d-fd9a491522e1
+		summarizeBy: sum
+		sourceColumn: velocidad_nominal_hora
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_horario_eur
+		dataType: double
+		formatString: 0
+		lineageTag: dd3cf0b0-fdde-41f4-a36b-45d02e5cd126
+		summarizeBy: sum
+		sourceColumn: coste_horario_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: a49daac5-733c-47bb-aaae-f69534e4def6
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clean_maestros_maquinas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\clean_maestros_maquinas.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"cod_maquina", type text}, {"nombre_maquina", type text}, {"seccion", type text}, {"velocidad_nominal_hora", type number}, {"coste_horario_eur", type number}, {"criticidad", type text}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

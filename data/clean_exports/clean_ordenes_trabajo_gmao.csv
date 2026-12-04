@@ -1,0 +1,114 @@
+﻿id_ot,cod_maquina,tipo_mantenimiento,fecha_inicio,fecha_fin,horas_reparacion,causa_raiz,coste_repuestos_eur
+OT-2026-0001,LIN-CARDA-01,Preventivo,2026-01-05 06:00:00,2026-01-05 07:57:00,1.95,Engrase rodamientos cilindros carda y revisión guarniciones,270.79
+OT-2026-0002,LIN-CARDA-01,Correctivo,2026-01-06 01:30:00,2026-01-06 05:25:48,3.93,Fallo rodamiento cilindro doffer por sobretemperatura,1142.77
+OT-2026-0003,LIN-PUNZ-01,Preventivo,2026-01-06 06:00:00,2026-01-06 07:53:24,1.89,Cambio programado de tablas de agujas y verificación excéntricas,241.35
+OT-2026-0004,LIN-CARDA-01,Correctivo,2026-01-07 01:00:00,2026-01-07 02:54:36,1.91,Atasco severo de fibra en tambor principal,1047.47
+OT-2026-0005,LIN-CARDA-01,Correctivo,2026-01-11 01:45:00,2026-01-11 03:01:48,1.28,Atasco severo de fibra en tambor principal,1179.39
+OT-2026-0006,LIN-PUNZ-01,Correctivo,2026-01-14 10:00:00,2026-01-14 13:06:36,3.11,Rotura múltiple de agujas por cuerpo extraño metálico,526.86
+OT-2026-0007,LIN-CARDA-01,Correctivo,2026-01-16 01:15:00,2026-01-16 03:45:00,2.5,Fallo rodamiento cilindro doffer por sobretemperatura,1020.63
+OT-2026-0008,LIN-TERM-01,Preventivo,2026-01-16 06:00:00,2026-01-16 09:07:48,3.13,"Limpieza quemadores, filtros de recirculación y cintas PTFE",140.94
+OT-2026-0009,LIN-CARDA-01,Correctivo,2026-01-16 12:45:00,2026-01-16 14:22:48,1.63,Fallo rodamiento cilindro doffer por sobretemperatura,1097.4
+OT-2026-0010,LIN-CORT-01,Preventivo,2026-01-19 14:00:00,2026-01-19 16:13:12,2.22,Afilado/sustitución cuchillas rotativas y ajuste servomotores,114.36
+OT-2026-0011,LIN-CARDA-01,Correctivo,2026-01-19 13:00:00,2026-01-19 18:06:36,5.11,Fallo rodamiento cilindro doffer por sobretemperatura,1068.63
+OT-2026-0012,LIN-CARDA-01,Preventivo,2026-01-20 14:00:00,2026-01-20 16:24:00,2.4,Calibración tensado de tela y limpieza aspiración fibra,176.2
+OT-2026-0013,LIN-CARDA-01,Correctivo,2026-01-21 04:30:00,2026-01-21 09:35:24,5.09,Fallo rodamiento cilindro doffer por sobretemperatura,758.84
+OT-2026-0014,LIN-PUNZ-01,Preventivo,2026-01-21 06:00:00,2026-01-21 09:12:00,3.21,Inspección lubricación cabezal punzonado y sensores de carrera,339.1
+OT-2026-0015,LIN-LAM-01,Preventivo,2026-01-22 06:00:00,2026-01-22 07:40:12,1.67,Limpieza rodillos calandra y calibración tensión bobina aluminio,224.3
+OT-2026-0016,LIN-CARDA-01,Correctivo,2026-01-22 10:45:00,2026-01-22 13:24:00,2.65,Atasco severo de fibra en tambor principal,363.55
+OT-2026-0017,LIN-PUNZ-01,Correctivo,2026-01-22 17:30:00,2026-01-22 21:15:00,3.75,Holgura en biela cabezal superior y vibración excesiva,463.95
+OT-2026-0018,LIN-PUNZ-01,Correctivo,2026-01-23 09:30:00,2026-01-23 12:48:00,3.3,Rotura múltiple de agujas por cuerpo extraño metálico,1339.31
+OT-2026-0019,LIN-TERM-01,Correctivo,2026-01-27 04:45:00,2026-01-27 07:58:48,3.23,Fallo válvula modulante gas quemador zona 1,1090.97
+OT-2026-0020,LIN-CARDA-01,Correctivo,2026-01-27 21:00:00,2026-01-27 23:27:00,2.45,Desajuste sensor fotocélula entrada napa,1017.47
+OT-2026-0021,LIN-PUNZ-01,Correctivo,2026-01-28 21:00:00,2026-01-29 00:36:36,3.61,Holgura en biela cabezal superior y vibración excesiva,750.42
+OT-2026-0022,LIN-PUNZ-01,Correctivo,2026-01-30 12:30:00,2026-01-30 17:58:12,5.47,Fallo variador de frecuencia motor principal punzonado,1495.1
+OT-2026-0023,LIN-CARDA-01,Correctivo,2026-02-02 16:00:00,2026-02-02 20:25:00,4.42,Atasco severo de fibra en tambor principal,513.32
+OT-2026-0024,LIN-CARDA-01,Preventivo,2026-02-05 06:00:00,2026-02-05 07:31:48,1.53,Calibración tensado de tela y limpieza aspiración fibra,161.93
+OT-2026-0025,LIN-CARDA-01,Correctivo,2026-02-05 06:00:00,2026-02-05 07:46:12,1.77,Fallo rodamiento cilindro doffer por sobretemperatura,823.04
+OT-2026-0026,LIN-PUNZ-01,Preventivo,2026-02-06 06:00:00,2026-02-06 08:55:48,2.93,Inspección lubricación cabezal punzonado y sensores de carrera,332.56
+OT-2026-0027,LIN-CARDA-01,Correctivo,2026-02-06 21:30:00,2026-02-06 23:16:48,1.78,Desajuste sensor fotocélula entrada napa,1358.0
+OT-2026-0028,LIN-CORT-01,Correctivo,2026-02-07 19:30:00,2026-02-07 22:09:00,2.65,Fallo encoder longitudinal corte transversal,146.13
+OT-2026-0029,LIN-TERM-01,Correctivo,2026-02-10 18:30:00,2026-02-10 19:34:48,1.08,Desalineación cinta transportadora teflonada,1020.9
+OT-2026-0030,LIN-CARDA-01,Correctivo,2026-02-14 16:15:00,2026-02-14 18:07:12,1.87,Rotura correa transmisión variador alimentación,1227.32
+OT-2026-0031,LIN-TERM-01,Preventivo,2026-02-16 06:00:00,2026-02-16 08:04:12,2.07,"Limpieza quemadores, filtros de recirculación y cintas PTFE",136.46
+OT-2026-0032,LIN-CARDA-01,Correctivo,2026-02-16 19:15:00,2026-02-16 20:35:24,1.34,Fallo rodamiento cilindro doffer por sobretemperatura,250.35
+OT-2026-0033,LIN-TERM-01,Correctivo,2026-02-16 15:45:00,2026-02-16 18:32:24,2.79,Desalineación cinta transportadora teflonada,563.31
+OT-2026-0034,LIN-TERM-01,Correctivo,2026-02-17 19:30:00,2026-02-17 20:47:24,1.29,Fallo válvula modulante gas quemador zona 1,398.58
+OT-2026-0035,LIN-PUNZ-01,Correctivo,2026-02-18 06:15:00,2026-02-18 09:43:48,3.48,Holgura en biela cabezal superior y vibración excesiva,365.39
+OT-2026-0036,LIN-CORT-01,Preventivo,2026-02-19 06:00:00,2026-02-19 07:42:00,1.7,Afilado/sustitución cuchillas rotativas y ajuste servomotores,367.6
+OT-2026-0037,LIN-CARDA-01,Preventivo,2026-02-20 06:00:00,2026-02-20 09:03:36,3.06,Calibración tensado de tela y limpieza aspiración fibra,130.07
+OT-2026-0038,LIN-PUNZ-01,Preventivo,2026-02-21 14:00:00,2026-02-21 16:46:48,2.78,Inspección lubricación cabezal punzonado y sensores de carrera,174.27
+OT-2026-0039,LIN-CARDA-01,Correctivo,2026-02-21 14:00:00,2026-02-21 17:16:48,3.28,Fallo rodamiento cilindro doffer por sobretemperatura,709.45
+OT-2026-0040,LIN-LAM-01,Preventivo,2026-02-22 14:00:00,2026-02-22 16:15:36,2.26,Limpieza rodillos calandra y calibración tensión bobina aluminio,314.72
+OT-2026-0041,LIN-CARDA-01,Correctivo,2026-02-27 18:45:00,2026-02-27 20:34:48,1.83,Desajuste sensor fotocélula entrada napa,1397.78
+OT-2026-0042,LIN-CARDA-01,Correctivo,2026-03-05 03:45:00,2026-03-05 05:30:00,1.75,Fallo rodamiento cilindro doffer por sobretemperatura,291.39
+OT-2026-0043,LIN-CARDA-01,Preventivo,2026-03-05 14:00:00,2026-03-05 16:10:12,2.17,Engrase rodamientos cilindros carda y revisión guarniciones,385.95
+OT-2026-0044,LIN-PUNZ-01,Preventivo,2026-03-06 06:00:00,2026-03-06 07:48:00,1.8,Inspección lubricación cabezal punzonado y sensores de carrera,398.6
+OT-2026-0045,LIN-PUNZ-01,Correctivo,2026-03-09 12:45:00,2026-03-09 16:42:36,3.96,Fallo sensor inductivo de posición de mesa,394.35
+OT-2026-0046,LIN-LAM-01,Correctivo,2026-03-10 01:30:00,2026-03-10 03:36:36,2.11,Fallo resistencia calentamiento rodillo laminador,747.3
+OT-2026-0047,LIN-PUNZ-01,Correctivo,2026-03-11 14:15:00,2026-03-11 19:14:24,4.99,Fallo sensor inductivo de posición de mesa,625.99
+OT-2026-0048,LIN-LAM-01,Correctivo,2026-03-13 04:00:00,2026-03-13 05:28:12,1.47,Fallo resistencia calentamiento rodillo laminador,228.7
+OT-2026-0049,LIN-LAM-01,Correctivo,2026-03-13 06:00:00,2026-03-13 06:54:00,0.9,Fallo resistencia calentamiento rodillo laminador,580.5
+OT-2026-0050,LIN-TERM-01,Preventivo,2026-03-16 06:00:00,2026-03-16 09:21:36,3.36,Calibración sondas PT100 y lazos PID de temperatura,343.66
+OT-2026-0051,LIN-TERM-01,Correctivo,2026-03-16 06:00:00,2026-03-16 07:21:36,1.36,Desalineación cinta transportadora teflonada,281.17
+OT-2026-0052,LIN-CORT-01,Preventivo,2026-03-19 14:00:00,2026-03-19 16:43:48,2.73,Afilado/sustitución cuchillas rotativas y ajuste servomotores,99.19
+OT-2026-0053,LIN-CARDA-01,Preventivo,2026-03-20 14:00:00,2026-03-20 17:27:36,3.46,Engrase rodamientos cilindros carda y revisión guarniciones,238.62
+OT-2026-0054,LIN-PUNZ-01,Preventivo,2026-03-21 06:00:00,2026-03-21 08:06:00,2.1,Inspección lubricación cabezal punzonado y sensores de carrera,278.64
+OT-2026-0055,LIN-LAM-01,Preventivo,2026-03-22 14:00:00,2026-03-22 16:18:36,2.31,Limpieza rodillos calandra y calibración tensión bobina aluminio,243.85
+OT-2026-0056,LIN-CARDA-01,Correctivo,2026-03-24 04:30:00,2026-03-24 06:55:48,2.43,Desajuste sensor fotocélula entrada napa,566.97
+OT-2026-0057,LIN-LAM-01,Correctivo,2026-03-24 09:15:00,2026-03-24 11:15:00,2.01,Rotura eje expansible portabobinas velo,480.34
+OT-2026-0058,LIN-CARDA-01,Correctivo,2026-03-31 07:00:00,2026-03-31 09:40:12,2.67,Rotura correa transmisión variador alimentación,399.7
+OT-2026-0059,LIN-CORT-01,Correctivo,2026-03-31 12:15:00,2026-03-31 15:28:48,3.23,Fallo encoder longitudinal corte transversal,543.97
+OT-2026-0060,LIN-TERM-01,Correctivo,2026-04-03 21:30:00,2026-04-03 23:49:48,2.33,Fallo válvula modulante gas quemador zona 1,321.94
+OT-2026-0061,LIN-CARDA-01,Preventivo,2026-04-05 06:00:00,2026-04-05 08:24:00,2.4,Engrase rodamientos cilindros carda y revisión guarniciones,216.51
+OT-2026-0062,LIN-PUNZ-01,Preventivo,2026-04-06 14:00:00,2026-04-06 15:39:36,1.66,Cambio programado de tablas de agujas y verificación excéntricas,338.04
+OT-2026-0063,LIN-CARDA-01,Correctivo,2026-04-07 10:00:00,2026-04-07 12:14:00,2.24,Rotura correa transmisión variador alimentación,550.92
+OT-2026-0064,LIN-PUNZ-01,Correctivo,2026-04-09 22:45:00,2026-04-10 02:17:24,3.54,Rotura múltiple de agujas por cuerpo extraño metálico,703.99
+OT-2026-0065,LIN-CARDA-01,Correctivo,2026-04-14 14:00:00,2026-04-14 19:11:24,5.19,Rotura correa transmisión variador alimentación,749.22
+OT-2026-0066,LIN-CORT-01,Correctivo,2026-04-14 15:30:00,2026-04-14 18:21:36,2.86,Fallo encoder longitudinal corte transversal,425.9
+OT-2026-0067,LIN-TERM-01,Preventivo,2026-04-16 06:00:00,2026-04-16 09:25:48,3.43,"Limpieza quemadores, filtros de recirculación y cintas PTFE",346.97
+OT-2026-0068,LIN-PUNZ-01,Correctivo,2026-04-16 12:00:00,2026-04-16 16:21:36,4.36,Rotura múltiple de agujas por cuerpo extraño metálico,849.33
+OT-2026-0069,LIN-CARDA-01,Correctivo,2026-04-18 12:45:00,2026-04-18 17:18:00,4.55,Atasco severo de fibra en tambor principal,801.92
+OT-2026-0070,LIN-CORT-01,Preventivo,2026-04-19 06:00:00,2026-04-19 09:05:24,3.09,Afilado/sustitución cuchillas rotativas y ajuste servomotores,113.41
+OT-2026-0071,LIN-CARDA-01,Preventivo,2026-04-20 14:00:00,2026-04-20 16:36:36,2.61,Engrase rodamientos cilindros carda y revisión guarniciones,353.69
+OT-2026-0072,LIN-TERM-01,Correctivo,2026-04-20 06:30:00,2026-04-20 08:22:12,1.87,Fallo válvula modulante gas quemador zona 1,201.13
+OT-2026-0073,LIN-PUNZ-01,Preventivo,2026-04-21 14:00:00,2026-04-21 16:55:48,2.93,Cambio programado de tablas de agujas y verificación excéntricas,344.2
+OT-2026-0074,LIN-LAM-01,Preventivo,2026-04-22 06:00:00,2026-04-22 08:44:24,2.74,Limpieza rodillos calandra y calibración tensión bobina aluminio,372.47
+OT-2026-0075,LIN-CARDA-01,Correctivo,2026-04-23 03:45:00,2026-04-23 07:52:48,4.13,Rotura correa transmisión variador alimentación,217.6
+OT-2026-0076,LIN-PUNZ-01,Correctivo,2026-04-29 17:45:00,2026-04-29 19:51:36,2.11,Fallo sensor inductivo de posición de mesa,245.27
+OT-2026-0077,LIN-CARDA-01,Preventivo,2026-05-05 06:00:00,2026-05-05 09:04:48,3.08,Engrase rodamientos cilindros carda y revisión guarniciones,347.58
+OT-2026-0078,LIN-PUNZ-01,Preventivo,2026-05-06 06:00:00,2026-05-06 09:18:36,3.31,Cambio programado de tablas de agujas y verificación excéntricas,348.84
+OT-2026-0079,LIN-TERM-01,Correctivo,2026-05-08 03:30:00,2026-05-08 04:33:00,1.06,Disparo térmico ventilador recirculación zona 2,193.13
+OT-2026-0080,LIN-PUNZ-01,Correctivo,2026-05-10 04:15:00,2026-05-10 08:28:12,4.22,Fallo variador de frecuencia motor principal punzonado,516.04
+OT-2026-0081,LIN-CARDA-01,Correctivo,2026-05-11 12:00:00,2026-05-11 16:55:12,4.92,Atasco severo de fibra en tambor principal,181.57
+OT-2026-0082,LIN-CARDA-01,Correctivo,2026-05-14 08:00:00,2026-05-14 11:12:36,3.21,Fallo rodamiento cilindro doffer por sobretemperatura,1083.68
+OT-2026-0083,LIN-TERM-01,Correctivo,2026-05-14 13:00:00,2026-05-14 16:30:36,3.51,Disparo térmico ventilador recirculación zona 2,159.72
+OT-2026-0084,LIN-LAM-01,Correctivo,2026-05-14 09:30:00,2026-05-14 10:34:48,1.08,Fallo resistencia calentamiento rodillo laminador,591.31
+OT-2026-0085,LIN-LAM-01,Correctivo,2026-05-15 12:15:00,2026-05-15 14:51:36,2.61,Rotura eje expansible portabobinas velo,243.69
+OT-2026-0086,LIN-TERM-01,Preventivo,2026-05-16 14:00:00,2026-05-16 17:03:00,3.05,"Limpieza quemadores, filtros de recirculación y cintas PTFE",371.59
+OT-2026-0087,LIN-CORT-01,Preventivo,2026-05-19 06:00:00,2026-05-19 07:55:48,1.93,Afilado/sustitución cuchillas rotativas y ajuste servomotores,223.7
+OT-2026-0088,LIN-PUNZ-01,Correctivo,2026-05-20 01:15:00,2026-05-20 02:37:48,1.38,Fallo sensor inductivo de posición de mesa,715.46
+OT-2026-0089,LIN-TERM-01,Correctivo,2026-05-19 22:45:00,2026-05-20 01:40:48,2.93,Disparo térmico ventilador recirculación zona 2,893.5
+OT-2026-0090,LIN-CARDA-01,Preventivo,2026-05-20 06:00:00,2026-05-20 09:16:48,3.28,Engrase rodamientos cilindros carda y revisión guarniciones,283.93
+OT-2026-0091,LIN-CARDA-01,Correctivo,2026-05-20 09:45:00,2026-05-20 11:36:36,1.86,Rotura correa transmisión variador alimentación,1060.23
+OT-2026-0092,LIN-LAM-01,Correctivo,2026-05-21 03:45:00,2026-05-21 07:28:48,3.73,Rotura eje expansible portabobinas velo,564.33
+OT-2026-0093,LIN-PUNZ-01,Preventivo,2026-05-21 14:00:00,2026-05-21 15:45:00,1.75,Cambio programado de tablas de agujas y verificación excéntricas,385.6
+OT-2026-0094,LIN-LAM-01,Preventivo,2026-05-22 06:00:00,2026-05-22 08:41:24,2.69,Limpieza rodillos calandra y calibración tensión bobina aluminio,183.74
+OT-2026-0095,LIN-TERM-01,Correctivo,2026-05-22 06:45:00,2026-05-22 09:17:24,2.54,Fallo válvula modulante gas quemador zona 1,392.84
+OT-2026-0096,LIN-CARDA-01,Correctivo,2026-05-26 06:30:00,2026-05-26 09:57:36,3.46,Atasco severo de fibra en tambor principal,698.11
+OT-2026-0097,LIN-PUNZ-01,Correctivo,2026-05-27 00:15:00,2026-05-27 05:16:48,5.03,Fallo variador de frecuencia motor principal punzonado,784.86
+OT-2026-0098,LIN-PUNZ-01,Correctivo,2026-06-01 10:15:00,2026-06-01 13:06:00,2.85,Fallo sensor inductivo de posición de mesa,1248.62
+OT-2026-0099,LIN-CARDA-01,Preventivo,2026-06-05 06:00:00,2026-06-05 07:42:00,1.7,Calibración tensado de tela y limpieza aspiración fibra,337.42
+OT-2026-0100,LIN-PUNZ-01,Preventivo,2026-06-06 06:00:00,2026-06-06 08:26:24,2.44,Inspección lubricación cabezal punzonado y sensores de carrera,171.91
+OT-2026-0101,LIN-CARDA-01,Correctivo,2026-06-07 04:45:00,2026-06-07 08:03:00,3.3,Fallo rodamiento cilindro doffer por sobretemperatura,1398.35
+OT-2026-0102,LIN-PUNZ-01,Correctivo,2026-06-11 00:00:00,2026-06-11 03:52:12,3.87,Fallo sensor inductivo de posición de mesa,995.58
+OT-2026-0103,LIN-CARDA-01,Correctivo,2026-06-14 01:00:00,2026-06-14 06:03:36,5.06,Atasco severo de fibra en tambor principal,307.5
+OT-2026-0104,LIN-TERM-01,Preventivo,2026-06-16 06:00:00,2026-06-16 08:10:48,2.18,"Limpieza quemadores, filtros de recirculación y cintas PTFE",262.83
+OT-2026-0105,LIN-CORT-01,Preventivo,2026-06-19 06:00:00,2026-06-19 09:24:36,3.41,Afilado/sustitución cuchillas rotativas y ajuste servomotores,139.8
+OT-2026-0106,LIN-CORT-01,Correctivo,2026-06-19 14:45:00,2026-06-19 18:15:00,3.5,Bloqueo neumático pisador de salida,260.41
+OT-2026-0107,LIN-CARDA-01,Preventivo,2026-06-20 14:00:00,2026-06-20 16:25:48,2.43,Engrase rodamientos cilindros carda y revisión guarniciones,219.15
+OT-2026-0108,LIN-PUNZ-01,Preventivo,2026-06-21 14:00:00,2026-06-21 16:26:24,2.44,Cambio programado de tablas de agujas y verificación excéntricas,136.21
+OT-2026-0109,LIN-LAM-01,Preventivo,2026-06-22 06:00:00,2026-06-22 09:20:24,3.34,Limpieza rodillos calandra y calibración tensión bobina aluminio,199.36
+OT-2026-0110,LIN-CARDA-01,Correctivo,2026-06-22 08:00:00,2026-06-22 10:42:36,2.71,Desajuste sensor fotocélula entrada napa,1188.96
+OT-2026-0111,LIN-CORT-01,Correctivo,2026-06-23 18:30:00,2026-06-23 20:05:24,1.59,Bloqueo neumático pisador de salida,122.89
+OT-2026-0112,LIN-CARDA-01,Correctivo,2026-06-25 04:30:00,2026-06-25 06:24:00,1.9,Desajuste sensor fotocélula entrada napa,983.0
+OT-2026-0113,LIN-LAM-01,Correctivo,2026-06-27 04:45:00,2026-06-27 08:10:48,3.43,Fallo resistencia calentamiento rodillo laminador,689.71

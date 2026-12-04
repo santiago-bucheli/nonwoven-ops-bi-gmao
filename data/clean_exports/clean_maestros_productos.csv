@@ -1,0 +1,9 @@
+﻿cod_producto,nombre_producto,familia,gramaje_gsm,pct_fibra_reciclada,coste_estandar_eur
+PANEL-PYL-20,Panel Termoacústico Trasdosado 20mm,Construcción,1100,82.0,4.85
+PANEL-PYL-AL,Panel Termoacústico Barrera Vapor Aluminio,Construcción,1250,80.5,6.4
+PANEL-SUPER,Panel Aislante Alta Densidad Super,Construcción,1600,84.0,7.25
+PANEL-FR2,"Panel Ignífugo Euroclase B-s1,d0",Construcción,1450,81.0,8.1
+PANEL-PASSIV,Panel Aislante Estándar Passivhaus,Construcción,1800,85.0,9.3
+PLACA-PET-ACUSTIC,Placa Fonoabsorbente PET Reciclado,Construcción,1350,83.5,7.6
+GEOTEX-PES-PUNZ,Geotextil Poliéster Punzonado Drenaje,Geotextil,300,70.0,2.35
+FIELTRO-CALZ-VULC,Fieltro Técnico Calzado Vulcanizable,Calzado,650,65.0,3.9

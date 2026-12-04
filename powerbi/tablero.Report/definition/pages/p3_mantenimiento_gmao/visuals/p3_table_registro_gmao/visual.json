@@ -1,0 +1,271 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p3_table_registro_gmao",
+  "position": {
+    "x": 648,
+    "y": 216,
+    "z": 500,
+    "width": 612,
+    "height": 484,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clean_ordenes_trabajo_gmao"
+                    }
+                  },
+                  "Property": "id_ot"
+                }
+              },
+              "queryRef": "clean_ordenes_trabajo_gmao.id_ot",
+              "nativeQueryRef": "id_ot",
+              "displayName": "Orden de Trabajo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clean_maestros_maquinas"
+                    }
+                  },
+                  "Property": "nombre_maquina"
+                }
+              },
+              "queryRef": "clean_maestros_maquinas.nombre_maquina",
+              "nativeQueryRef": "nombre_maquina",
+              "displayName": "Máquina / Línea"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clean_ordenes_trabajo_gmao"
+                    }
+                  },
+                  "Property": "tipo_mantenimiento"
+                }
+              },
+              "queryRef": "clean_ordenes_trabajo_gmao.tipo_mantenimiento",
+              "nativeQueryRef": "tipo_mantenimiento",
+              "displayName": "Tipo de Mantenimiento"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "clean_ordenes_trabajo_gmao"
+                    }
+                  },
+                  "Property": "causa_raiz"
+                }
+              },
+              "queryRef": "clean_ordenes_trabajo_gmao.causa_raiz",
+              "nativeQueryRef": "causa_raiz",
+              "displayName": "Causa Raíz"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "clean_ordenes_trabajo_gmao"
+                        }
+                      },
+                      "Property": "horas_reparacion"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(clean_ordenes_trabajo_gmao.horas_reparacion)",
+              "nativeQueryRef": "Horas de Parada",
+              "displayName": "Horas de Parada"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "clean_ordenes_trabajo_gmao"
+                        }
+                      },
+                      "Property": "coste_repuestos_eur"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(clean_ordenes_trabajo_gmao.coste_repuestos_eur)",
+              "nativeQueryRef": "Coste Repuestos (€)",
+              "displayName": "Coste Repuestos (€)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CBD5E1'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Registro de Órdenes de Trabajo GMAO (Preventivo vs. Correctivo)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F172A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle de intervenciones técnicas, duración de parada y coste de repuestos'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#64748B'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,116 @@
+table clean_ordenes_fabricacion
+	lineageTag: 77731f61-e232-4c82-946c-cc4e550ec401
+
+	column id_of
+		dataType: string
+		lineageTag: 85378b5f-8ae8-4f8f-a1e2-ee496115d2a7
+		summarizeBy: none
+		sourceColumn: id_of
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 01d95749-d55d-4ccd-b0cc-e841b8e6d1aa
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variation
+			isDefault
+			relationship: fb03c444-b99a-4e6c-820c-93e789ab5f64
+			defaultHierarchy: LocalDateTable_5dee65bb-5deb-490d-a6b2-784237b47afb.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: 7abb58a2-5261-4ca6-803b-fd41b0c4b439
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_maquina
+		dataType: string
+		lineageTag: ccf37833-709f-4ea9-bcb2-dc2f64388c01
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_producto
+		dataType: string
+		lineageTag: 1986928b-2dad-4f90-876f-ab70e7e15512
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_planificado_h
+		dataType: double
+		formatString: 0
+		lineageTag: f67e0dfb-4789-4b25-8322-925af9f609be
+		summarizeBy: sum
+		sourceColumn: tiempo_planificado_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_operativo_h
+		dataType: double
+		formatString: 0
+		lineageTag: 84cbd6b6-0a2d-4214-924e-bdcb2775af26
+		summarizeBy: sum
+		sourceColumn: tiempo_operativo_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_buena
+		dataType: double
+		formatString: 0
+		lineageTag: cfec8c0f-6f6b-4bfa-ba70-d7a86f63dafa
+		summarizeBy: sum
+		sourceColumn: cantidad_buena
+
+		annotation SummarizationSetBy = Automatic
+
+	column merma_scrap
+		dataType: double
+		formatString: 0
+		lineageTag: 9f7668fd-c370-471a-a814-fe9bbe13f934
+		summarizeBy: sum
+		sourceColumn: merma_scrap
+
+		annotation SummarizationSetBy = Automatic
+
+	column causa_merma
+		dataType: string
+		lineageTag: 694081c3-6977-4cc7-9f8a-e63087aa93da
+		summarizeBy: none
+		sourceColumn: causa_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column entrega_a_tiempo
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e46f9a5-ae77-4056-b510-620e226058f7
+		summarizeBy: sum
+		sourceColumn: entrega_a_tiempo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clean_ordenes_fabricacion = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\clean_ordenes_fabricacion.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"id_of", type text}, {"fecha", type date}, {"turno", type text}, {"cod_maquina", type text}, {"cod_producto", type text}, {"tiempo_planificado_h", type number}, {"tiempo_operativo_h", type number}, {"cantidad_buena", type number}, {"merma_scrap", type number}, {"causa_merma", type text}, {"entrega_a_tiempo", Int64.Type}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

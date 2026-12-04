@@ -1,0 +1,198 @@
+table vw_gmao_fiabilidad_activos
+	lineageTag: a022c500-dee0-47c4-b26d-4dd48e6abeff
+
+	column cod_maquina
+		dataType: string
+		lineageTag: d9fe97dc-7430-4616-9db9-bdf6cf794555
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_maquina
+		dataType: string
+		lineageTag: 748fe24a-383f-4325-975c-958170510312
+		summarizeBy: none
+		sourceColumn: nombre_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column seccion
+		dataType: string
+		lineageTag: 9f8d388e-261a-44bd-91a1-81fac45d7ef4
+		summarizeBy: none
+		sourceColumn: seccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: 8b65033e-add0-4fb0-9e69-9ea029d7822b
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column causa_raiz
+		dataType: string
+		lineageTag: 25847206-7db6-476e-8f9c-7aee20afacd6
+		summarizeBy: none
+		sourceColumn: causa_raiz
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_mantenimiento_predominante
+		dataType: string
+		lineageTag: 9d07ea68-5b9b-4a8a-8e39-53088ebebb3a
+		summarizeBy: none
+		sourceColumn: tipo_mantenimiento_predominante
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_ots
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e63ecea-428e-466e-b5c6-ee8f50a777b7
+		summarizeBy: sum
+		sourceColumn: total_ots
+
+		annotation SummarizationSetBy = Automatic
+
+	column num_ots_preventivas
+		dataType: int64
+		formatString: 0
+		lineageTag: fbb15d45-80aa-4ca7-a230-218484ff3bbc
+		summarizeBy: sum
+		sourceColumn: num_ots_preventivas
+
+		annotation SummarizationSetBy = Automatic
+
+	column num_averias_correctivas
+		dataType: int64
+		formatString: 0
+		lineageTag: 957333a0-6e9d-4beb-83ea-ae005b1f484e
+		summarizeBy: sum
+		sourceColumn: num_averias_correctivas
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_operativas_maquina
+		dataType: double
+		formatString: 0
+		lineageTag: 6974dd0d-1202-41af-9653-5a2eba3d5cdb
+		summarizeBy: sum
+		sourceColumn: horas_operativas_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_parada_no_planificada
+		dataType: double
+		formatString: 0
+		lineageTag: 894287e2-b845-416a-8c9c-991ee1ddfbd5
+		summarizeBy: sum
+		sourceColumn: horas_parada_no_planificada
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_parada_preventiva
+		dataType: double
+		formatString: 0
+		lineageTag: 97191802-14c3-4298-8e22-8d6adae3f0ef
+		summarizeBy: sum
+		sourceColumn: horas_parada_preventiva
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_reparacion_total
+		dataType: double
+		formatString: 0
+		lineageTag: 15ee0cb1-091a-40b6-8a4c-729f55c23624
+		summarizeBy: sum
+		sourceColumn: horas_reparacion_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column mtbf_causa_h
+		dataType: double
+		formatString: 0
+		lineageTag: f7d38b69-ad3f-4a26-b5dd-910dc462704e
+		summarizeBy: sum
+		sourceColumn: mtbf_causa_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column mttr_causa_h
+		dataType: double
+		formatString: 0
+		lineageTag: 58bc2b70-494e-40ca-9c3e-4be36a02674c
+		summarizeBy: sum
+		sourceColumn: mttr_causa_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column mtbf_maquina_h
+		dataType: double
+		formatString: 0
+		lineageTag: 144a8661-b3eb-4eeb-abc6-8b0cc908b669
+		summarizeBy: sum
+		sourceColumn: mtbf_maquina_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column mttr_maquina_h
+		dataType: double
+		formatString: 0
+		lineageTag: 4d4d0851-73e6-4c99-a215-a3f4fd390fdf
+		summarizeBy: sum
+		sourceColumn: mttr_maquina_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column ratio_preventivo_vs_correctivo
+		dataType: double
+		formatString: 0
+		lineageTag: 31b8b255-6774-4380-be70-c160f337a7aa
+		summarizeBy: sum
+		sourceColumn: ratio_preventivo_vs_correctivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_preventivo_maquina
+		dataType: double
+		formatString: 0
+		lineageTag: f4c20d6d-699f-4296-9939-c1729286a4ff
+		summarizeBy: sum
+		sourceColumn: pct_preventivo_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_repuestos_eur
+		dataType: double
+		formatString: 0
+		lineageTag: 37a75c9b-d222-47b3-acf9-c247e3cad896
+		summarizeBy: sum
+		sourceColumn: coste_repuestos_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_parada_no_planificada_eur
+		dataType: double
+		formatString: 0
+		lineageTag: 90bcf1c2-336d-497b-85eb-af90143ce8b2
+		summarizeBy: sum
+		sourceColumn: coste_parada_no_planificada_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_gmao_fiabilidad_activos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\vw_gmao_fiabilidad_activos.csv"),[Delimiter=",", Columns=21, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"cod_maquina", type text}, {"nombre_maquina", type text}, {"seccion", type text}, {"criticidad", type text}, {"causa_raiz", type text}, {"tipo_mantenimiento_predominante", type text}, {"total_ots", Int64.Type}, {"num_ots_preventivas", Int64.Type}, {"num_averias_correctivas", Int64.Type}, {"horas_operativas_maquina", type number}, {"horas_parada_no_planificada", type number}, {"horas_parada_preventiva", type number}, {"horas_reparacion_total", type number}, {"mtbf_causa_h", type number}, {"mttr_causa_h", type number}, {"mtbf_maquina_h", type number}, {"mttr_maquina_h", type number}, {"ratio_preventivo_vs_correctivo", type number}, {"pct_preventivo_maquina", type number}, {"coste_repuestos_eur", type number}, {"coste_parada_no_planificada_eur", type number}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

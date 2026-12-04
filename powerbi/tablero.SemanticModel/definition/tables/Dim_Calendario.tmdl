@@ -1,0 +1,84 @@
+/// Dimensión de calendario maestro para análisis temporal de producción ERP, mantenimiento GMAO y calidad.
+table Dim_Calendario
+	lineageTag: c228b3a4-dd1d-46d9-9586-a2d2798288cd
+	dataCategory: Time
+
+	column Date
+		isUnique
+		lineageTag: d6d6ed35-c082-4aee-852f-24bfdce2997c
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Año
+		lineageTag: a0d2c530-b661-459f-b1ab-8f8cd546e8d9
+		isNameInferred
+		sourceColumn: [Año]
+
+	column Num_Mes
+		lineageTag: 7e816386-94c4-4788-a927-fe073253ce1c
+		isNameInferred
+		sourceColumn: [Num_Mes]
+
+	column Mes
+		lineageTag: 1adcd759-6f06-4b00-9504-5df3fe124298
+		isNameInferred
+		sourceColumn: [Mes]
+		sortByColumn: Num_Mes
+
+	column Mes_Corto
+		lineageTag: 20695cb4-5cce-4ad5-8074-1a11785b52e5
+		isNameInferred
+		sourceColumn: [Mes_Corto]
+		sortByColumn: Num_Mes
+
+	column Año_Mes
+		lineageTag: cdf36063-e0f0-4c57-9b68-0d3cbb8e9c44
+		isNameInferred
+		sourceColumn: [Año_Mes]
+
+	column Trimestre
+		lineageTag: 06466944-381c-4319-bf34-a17464f75262
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+	column Semana_ISO
+		lineageTag: 6ea9bec1-cceb-4a41-80d4-a487759f45b9
+		isNameInferred
+		sourceColumn: [Semana_ISO]
+
+	column Dia_Semana_Num
+		lineageTag: 8926611f-0ce6-4bde-8832-4c5c4d1fe64f
+		isNameInferred
+		sourceColumn: [Dia_Semana_Num]
+
+	column Dia_Semana
+		lineageTag: 15595bb8-de28-42d3-a3e3-48edf41e99a5
+		isNameInferred
+		sourceColumn: [Dia_Semana]
+		sortByColumn: Dia_Semana_Num
+
+	column Es_Fin_Semana
+		lineageTag: de47f860-eaa5-4aae-884f-8a7d6fccc82a
+		isNameInferred
+		sourceColumn: [Es_Fin_Semana]
+
+	partition Dim_Calendario = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    CALENDAR(
+				        MIN('clean_ordenes_fabricacion'[fecha]),
+				        MAX('clean_ordenes_fabricacion'[fecha])
+				    ),
+				    "Año", YEAR([Date]),
+				    "Num_Mes", MONTH([Date]),
+				    "Mes", FORMAT([Date], "MMMM", "es-ES"),
+				    "Mes_Corto", FORMAT([Date], "MMM", "es-ES"),
+				    "Año_Mes", FORMAT([Date], "YYYY-MM"),
+				    "Trimestre", "T" & FORMAT([Date], "Q"),
+				    "Semana_ISO", WEEKNUM([Date], 21),
+				    "Dia_Semana_Num", WEEKDAY([Date], 2),
+				    "Dia_Semana", FORMAT([Date], "dddd", "es-ES"),
+				    "Es_Fin_Semana", IF(WEEKDAY([Date], 2) >= 6, "Sí", "No")
+				)
+

@@ -1,0 +1,99 @@
+table clean_ordenes_trabajo_gmao
+	lineageTag: 90fcbcc3-4973-458f-9f09-3abdded4afa5
+
+	column id_ot
+		dataType: string
+		lineageTag: a1ffdbd0-ab5f-41aa-b078-55d824c1acb7
+		summarizeBy: none
+		sourceColumn: id_ot
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_maquina
+		dataType: string
+		lineageTag: 239dd0cf-816b-4614-93e8-061111387aff
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_mantenimiento
+		dataType: string
+		lineageTag: ca7f96ca-f129-45ca-a8c1-517b98811129
+		summarizeBy: none
+		sourceColumn: tipo_mantenimiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_inicio
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c84fa139-549a-4c18-9347-c5ac3dd25481
+		summarizeBy: none
+		sourceColumn: fecha_inicio
+
+		variation Variation
+			isDefault
+			relationship: 54f7eb15-7862-47b2-a8b3-16757b089425
+			defaultHierarchy: LocalDateTable_b20c7d93-c755-4e74-87aa-c33d2fa6ff3a.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_fin
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e85d54ba-f7ef-4c02-8bfa-38d61d782cc1
+		summarizeBy: none
+		sourceColumn: fecha_fin
+
+		variation Variation
+			isDefault
+			relationship: 92708c2e-0fbe-4062-890e-941b335487f9
+			defaultHierarchy: LocalDateTable_82a9ab11-c347-41bd-8068-4eb5899494bb.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_reparacion
+		dataType: double
+		formatString: 0
+		lineageTag: fe1472d3-8f7b-4fb5-a511-5e4b4606b1a9
+		summarizeBy: sum
+		sourceColumn: horas_reparacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column causa_raiz
+		dataType: string
+		lineageTag: ad3352d8-f7b7-49a3-a165-0279faf01733
+		summarizeBy: none
+		sourceColumn: causa_raiz
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_repuestos_eur
+		dataType: double
+		formatString: 0
+		lineageTag: 22e479bb-dc94-420b-9909-989a4d83142e
+		summarizeBy: sum
+		sourceColumn: coste_repuestos_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Fecha de inicio de la orden de trabajo GMAO truncada a día para relación con Dim_Calendario.
+	column fecha_inicio_dia = DATE(YEAR('clean_ordenes_trabajo_gmao'[fecha_inicio]), MONTH('clean_ordenes_trabajo_gmao'[fecha_inicio]), DAY('clean_ordenes_trabajo_gmao'[fecha_inicio]))
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: cb955170-8470-4831-a154-649469de22e5
+
+	partition clean_ordenes_trabajo_gmao = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\clean_ordenes_trabajo_gmao.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"id_ot", type text}, {"cod_maquina", type text}, {"tipo_mantenimiento", type text}, {"fecha_inicio", type datetime}, {"fecha_fin", type datetime}, {"horas_reparacion", type number}, {"causa_raiz", type text}, {"coste_repuestos_eur", type number}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

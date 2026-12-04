@@ -1,0 +1,104 @@
+table clean_incidencias_calidad
+	lineageTag: 30e7293e-5e86-427e-946d-90a31282a683
+
+	column id_incidencia
+		dataType: string
+		lineageTag: 777b1971-e4f6-4fb5-be3e-3fc51faf4821
+		summarizeBy: none
+		sourceColumn: id_incidencia
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_of
+		dataType: string
+		lineageTag: 97699287-af32-458d-ad41-f3064ea7bb86
+		summarizeBy: none
+		sourceColumn: id_of
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_deteccion
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 55cfc11d-177d-4545-866b-ab9bce786a37
+		summarizeBy: none
+		sourceColumn: fecha_deteccion
+
+		variation Variation
+			isDefault
+			relationship: c03156d7-a801-4204-a3b7-bcc778356689
+			defaultHierarchy: LocalDateTable_56d441b9-8295-49a7-88bc-15c0f50a23a3.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cod_maquina
+		dataType: string
+		lineageTag: 66dc3147-913c-4d26-a891-79b884b96a85
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_producto
+		dataType: string
+		lineageTag: 4bed1392-ac2e-4e6d-9192-c180ce461b59
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column origen_deteccion
+		dataType: string
+		lineageTag: c84f73ba-158c-45c4-a547-8f62572c8a4b
+		summarizeBy: none
+		sourceColumn: origen_deteccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_defecto
+		dataType: string
+		lineageTag: 0c9c6cb9-e812-4d3d-968f-eb19751bd8fe
+		summarizeBy: none
+		sourceColumn: tipo_defecto
+
+		annotation SummarizationSetBy = Automatic
+
+	column severidad
+		dataType: string
+		lineageTag: 628ef8bb-c336-4992-9947-6ecb35522e42
+		summarizeBy: none
+		sourceColumn: severidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_afectadas
+		dataType: double
+		formatString: 0
+		lineageTag: 0ef19309-f58d-45ae-b2ea-80ff428d8d9d
+		summarizeBy: sum
+		sourceColumn: unidades_afectadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column accion_tomada
+		dataType: string
+		lineageTag: 2d0de280-31fe-478a-b049-94034f5cf2f8
+		summarizeBy: none
+		sourceColumn: accion_tomada
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clean_incidencias_calidad = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\clean_incidencias_calidad.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"id_incidencia", type text}, {"id_of", type text}, {"fecha_deteccion", type date}, {"cod_maquina", type text}, {"cod_producto", type text}, {"origen_deteccion", type text}, {"tipo_defecto", type text}, {"severidad", type text}, {"unidades_afectadas", type number}, {"accion_tomada", type text}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

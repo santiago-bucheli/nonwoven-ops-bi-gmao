@@ -1,0 +1,24 @@
+﻿cod_maquina,nombre_maquina,seccion,criticidad,causa_raiz,tipo_mantenimiento_predominante,total_ots,num_ots_preventivas,num_averias_correctivas,horas_operativas_maquina,horas_parada_no_planificada,horas_parada_preventiva,horas_reparacion_total,mtbf_causa_h,mttr_causa_h,mtbf_maquina_h,mttr_maquina_h,ratio_preventivo_vs_correctivo,pct_preventivo_maquina,coste_repuestos_eur,coste_parada_no_planificada_eur
+LIN-CARDA-01,Carda Principal,Formación de Napa,Crítica,Atasco severo de fibra en tambor principal,Correctivo,8,0,8,3415.84,28.25,0.0,28.25,426.98,3.53,110.19,2.97,0.39,27.91,5092.83,5226.25
+LIN-CARDA-01,Carda Principal,Formación de Napa,Crítica,Calibración tensado de tela y limpieza aspiración fibra,Preventivo,4,4,0,3415.84,0.0,8.69,8.69,,,110.19,2.97,0.39,27.91,805.62,0.0
+LIN-CARDA-01,Carda Principal,Formación de Napa,Crítica,Desajuste sensor fotocélula entrada napa,Correctivo,6,0,6,3415.84,13.1,0.0,13.1,569.31,2.18,110.19,2.97,0.39,27.91,6512.18,2423.5
+LIN-CARDA-01,Carda Principal,Formación de Napa,Crítica,Engrase rodamientos cilindros carda y revisión guarniciones,Preventivo,8,8,0,3415.84,0.0,21.38,21.38,,,110.19,2.97,0.39,27.91,2316.22,0.0
+LIN-CARDA-01,Carda Principal,Formación de Napa,Crítica,Fallo rodamiento cilindro doffer por sobretemperatura,Correctivo,11,0,11,3415.84,32.91,0.0,32.91,310.53,2.99,110.19,2.97,0.39,27.91,9644.53,6088.35
+LIN-CARDA-01,Carda Principal,Formación de Napa,Crítica,Rotura correa transmisión variador alimentación,Correctivo,6,0,6,3415.84,17.96,0.0,17.96,569.31,2.99,110.19,2.97,0.39,27.91,4204.99,3322.6
+LIN-CORT-01,Cortadora Paneles,Conversión y Corte,Media,Afilado/sustitución cuchillas rotativas y ajuste servomotores,Preventivo,6,6,0,2920.26,0.0,15.08,15.08,,,584.05,2.77,1.2,54.55,1058.06,0.0
+LIN-CORT-01,Cortadora Paneles,Conversión y Corte,Media,Bloqueo neumático pisador de salida,Correctivo,2,0,2,2920.26,5.09,0.0,5.09,1460.13,2.54,584.05,2.77,1.2,54.55,383.3,585.35
+LIN-CORT-01,Cortadora Paneles,Conversión y Corte,Media,Fallo encoder longitudinal corte transversal,Correctivo,3,0,3,2920.26,8.74,0.0,8.74,973.42,2.91,584.05,2.77,1.2,54.55,1116.0,1005.1
+LIN-LAM-01,Laminadora Aluminio/Velo,Acabado Técnico,Alta,Fallo resistencia calentamiento rodillo laminador,Correctivo,5,0,5,2916.48,8.99,0.0,8.99,583.3,1.8,364.56,2.17,0.75,42.86,2837.52,1303.55
+LIN-LAM-01,Laminadora Aluminio/Velo,Acabado Técnico,Alta,Limpieza rodillos calandra y calibración tensión bobina aluminio,Preventivo,6,6,0,2916.48,0.0,15.01,15.01,,,364.56,2.17,0.75,42.86,1538.44,0.0
+LIN-LAM-01,Laminadora Aluminio/Velo,Acabado Técnico,Alta,Rotura eje expansible portabobinas velo,Correctivo,3,0,3,2916.48,8.35,0.0,8.35,972.16,2.78,364.56,2.17,0.75,42.86,1288.36,1210.75
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,Crítica,Cambio programado de tablas de agujas y verificación excéntricas,Preventivo,6,6,0,3261.95,0.0,13.98,13.98,,,203.87,3.69,0.75,42.86,1794.24,0.0
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,Crítica,Fallo sensor inductivo de posición de mesa,Correctivo,6,0,6,3261.95,19.16,0.0,19.16,543.66,3.19,203.87,3.69,0.75,42.86,4225.27,3065.6
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,Crítica,Fallo variador de frecuencia motor principal punzonado,Correctivo,3,0,3,3261.95,14.72,0.0,14.72,1087.32,4.91,203.87,3.69,0.75,42.86,2796.0,2355.2
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,Crítica,Holgura en biela cabezal superior y vibración excesiva,Correctivo,3,0,3,3261.95,10.84,0.0,10.84,1087.32,3.61,203.87,3.69,0.75,42.86,1579.76,1734.4
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,Crítica,Inspección lubricación cabezal punzonado y sensores de carrera,Preventivo,6,6,0,3261.95,0.0,15.26,15.26,,,203.87,3.69,0.75,42.86,1695.08,0.0
+LIN-PUNZ-01,Punzonadora Geotextil,Consolidación Mecánica,Crítica,Rotura múltiple de agujas por cuerpo extraño metálico,Correctivo,4,0,4,3261.95,14.31,0.0,14.31,815.49,3.58,203.87,3.69,0.75,42.86,3419.49,2289.6
+LIN-TERM-01,Horno Termofijado,Consolidación Térmica,Alta,Calibración sondas PT100 y lazos PID de temperatura,Preventivo,1,1,0,3490.84,0.0,3.36,3.36,,,317.35,2.18,0.55,35.29,343.66,0.0
+LIN-TERM-01,Horno Termofijado,Consolidación Térmica,Alta,Desalineación cinta transportadora teflonada,Correctivo,3,0,3,3490.84,5.23,0.0,5.23,1163.61,1.74,317.35,2.18,0.55,35.29,1865.38,1098.3
+LIN-TERM-01,Horno Termofijado,Consolidación Térmica,Alta,Disparo térmico ventilador recirculación zona 2,Correctivo,3,0,3,3490.84,7.5,0.0,7.5,1163.61,2.5,317.35,2.18,0.55,35.29,1246.35,1575.0
+LIN-TERM-01,Horno Termofijado,Consolidación Térmica,Alta,Fallo válvula modulante gas quemador zona 1,Correctivo,5,0,5,3490.84,11.26,0.0,11.26,698.17,2.25,317.35,2.18,0.55,35.29,2405.46,2364.6
+LIN-TERM-01,Horno Termofijado,Consolidación Térmica,Alta,"Limpieza quemadores, filtros de recirculación y cintas PTFE",Preventivo,5,5,0,3490.84,0.0,13.86,13.86,,,317.35,2.18,0.55,35.29,1258.79,0.0

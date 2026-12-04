@@ -1,0 +1,144 @@
+/// Tabla dedicada de medidas KPI explícitas de Producción (OEE), Merma, Servicio (OTD), Fiabilidad GMAO y Calidad (Visión Artificial).
+table _Medidas_KPI
+	lineageTag: 3b9a3388-8059-4582-ae33-6b65d353227c
+
+	/// Porcentaje de tiempo operativo real respecto al tiempo planificado de turno. Refleja pérdidas por averías GMAO, mantenimientos preventivos y microparadas. Fórmula: SUM(tiempo_operativo_h) / SUM(tiempo_planificado_h).
+	measure 'Disponibilidad %' =
+			DIVIDE(
+			    SUM('clean_ordenes_fabricacion'[tiempo_operativo_h]),
+			    SUM('clean_ordenes_fabricacion'[tiempo_planificado_h]),
+			    0
+			)
+		formatString: 0.00%
+		displayFolder: 01. Producción & OEE
+		lineageTag: bdb65f76-9e09-4a65-99f1-af227840dd54
+
+	/// Relación entre la producción total fabricada (buena + merma) y la producción teórica a velocidad nominal durante el tiempo operativo real. Detecta pérdidas de velocidad y arranques lentos.
+	measure 'Rendimiento %' =
+			VAR ProduccionTotal =
+			    SUM('clean_ordenes_fabricacion'[cantidad_buena])
+			        + SUM('clean_ordenes_fabricacion'[merma_scrap])
+			VAR ProduccionTeoricaOperativa =
+			    SUMX(
+			        'clean_ordenes_fabricacion',
+			        'clean_ordenes_fabricacion'[tiempo_operativo_h]
+			            * RELATED('clean_maestros_maquinas'[velocidad_nominal_hora])
+			    )
+			RETURN
+			    DIVIDE(ProduccionTotal, ProduccionTeoricaOperativa, 0)
+		formatString: 0.00%
+		displayFolder: 01. Producción & OEE
+		lineageTag: 3cd94b80-8506-45df-9bf4-5d3a55d06223
+
+	/// Porcentaje de producción buena conforme sobre la producción total fabricada (buena + merma). Complemento directo de la tasa de merma.
+	measure 'Calidad %' =
+			VAR CantidadBuena = SUM('clean_ordenes_fabricacion'[cantidad_buena])
+			VAR ProduccionTotal =
+			    CantidadBuena + SUM('clean_ordenes_fabricacion'[merma_scrap])
+			RETURN
+			    DIVIDE(CantidadBuena, ProduccionTotal, 0)
+		formatString: 0.00%
+		displayFolder: 01. Producción & OEE
+		lineageTag: faa17e0c-dda1-4de0-aacd-af923906e0a0
+
+	/// Eficiencia Global de los Equipos (Overall Equipment Effectiveness). Producto de Disponibilidad % × Rendimiento % × Calidad %. Indicador maestro de productividad de planta.
+	measure 'OEE %' = [Disponibilidad %] * [Rendimiento %] * [Calidad %]
+		formatString: 0.00%
+		displayFolder: 01. Producción & OEE
+		lineageTag: b9cbb0f3-2f02-4894-a0b7-b31bb257f912
+
+	/// Porcentaje de material rechazado (scrap) sobre la producción total fabricada en m². Permite monitorizar desviaciones de gramaje, roturas de napa y defectos de corte o laminación.
+	measure 'Merma %' =
+			VAR MermaTotal = SUM('clean_ordenes_fabricacion'[merma_scrap])
+			VAR ProduccionTotal =
+			    SUM('clean_ordenes_fabricacion'[cantidad_buena]) + MermaTotal
+			RETURN
+			    DIVIDE(MermaTotal, ProduccionTotal, 0)
+		formatString: 0.00%
+		displayFolder: 02. Merma & Servicio
+		lineageTag: 764354c8-91f5-4066-90b9-b9bcd0032b67
+
+	/// Impacto económico directo de la merma de producción valorada al coste estándar unitario de cada referencia de producto (€). Fórmula: SUMX(merma_scrap × coste_estandar_eur).
+	measure 'Coste Merma €' =
+			SUMX(
+			    'clean_ordenes_fabricacion',
+			    'clean_ordenes_fabricacion'[merma_scrap]
+			        * RELATED('clean_maestros_productos'[coste_estandar_eur])
+			)
+		formatString: #,##0.00 €
+		displayFolder: 02. Merma & Servicio
+		lineageTag: 00b65b4b-0e3c-4b47-a4d7-c800ad634eee
+
+	/// On-Time Delivery (OTD): porcentaje de órdenes de fabricación completadas y entregadas a tiempo según planificación comercial.
+	measure 'OTD Entregas a Tiempo %' =
+			DIVIDE(
+			    SUM('clean_ordenes_fabricacion'[entrega_a_tiempo]),
+			    COUNTROWS('clean_ordenes_fabricacion'),
+			    0
+			)
+		formatString: 0.00%
+		displayFolder: 02. Merma & Servicio
+		lineageTag: 99053068-59e5-4663-bb4d-3aa75d19a3ce
+
+	/// Mean Time Between Failures (MTBF): tiempo medio operativo (en horas) entre averías correctivas no planificadas registradas en GMAO. A mayor valor, mayor fiabilidad del activo.
+	measure 'MTBF Horas' =
+			VAR HorasOperativas = SUM('clean_ordenes_fabricacion'[tiempo_operativo_h])
+			VAR AveriasCorrectivas =
+			    CALCULATE(
+			        COUNTROWS('clean_ordenes_trabajo_gmao'),
+			        'clean_ordenes_trabajo_gmao'[tipo_mantenimiento] = "Correctivo"
+			    )
+			RETURN
+			    DIVIDE(HorasOperativas, AveriasCorrectivas)
+		formatString: #,##0.00 "h"
+		displayFolder: 03. Fiabilidad GMAO
+		lineageTag: dc44b7bd-99ea-4c78-9b68-299bf2b6b1a1
+
+	/// Mean Time To Repair (MTTR): duración media (en horas) de reparación de las órdenes de trabajo correctivas en GMAO. Mide la agilidad de respuesta y recuperación de mantenimiento.
+	measure 'MTTR Horas' =
+			VAR HorasReparacionCorrectiva =
+			    CALCULATE(
+			        SUM('clean_ordenes_trabajo_gmao'[horas_reparacion]),
+			        'clean_ordenes_trabajo_gmao'[tipo_mantenimiento] = "Correctivo"
+			    )
+			VAR AveriasCorrectivas =
+			    CALCULATE(
+			        COUNTROWS('clean_ordenes_trabajo_gmao'),
+			        'clean_ordenes_trabajo_gmao'[tipo_mantenimiento] = "Correctivo"
+			    )
+			RETURN
+			    DIVIDE(HorasReparacionCorrectiva, AveriasCorrectivas)
+		formatString: #,##0.00 "h"
+		displayFolder: 03. Fiabilidad GMAO
+		lineageTag: ac3e6994-1f1e-46e6-b0e5-89e22451fb30
+
+	/// Porcentaje de órdenes de trabajo preventivas sobre el total de órdenes de trabajo GMAO (Preventivas + Correctivas). Refleja el nivel de madurez y proactividad del plan de mantenimiento.
+	measure 'Ratio Preventivo %' =
+			VAR OTsPreventivas =
+			    CALCULATE(
+			        COUNTROWS('clean_ordenes_trabajo_gmao'),
+			        'clean_ordenes_trabajo_gmao'[tipo_mantenimiento] = "Preventivo"
+			    )
+			VAR TotalOTs = COUNTROWS('clean_ordenes_trabajo_gmao')
+			RETURN
+			    DIVIDE(OTsPreventivas, TotalOTs, 0)
+		formatString: 0.0%
+		displayFolder: 03. Fiabilidad GMAO
+		lineageTag: a24bba56-8826-42e5-9664-fcd1a52b46a7
+
+	/// Número total de alertas de calidad detectadas por los sistemas de visión artificial en línea (origen Vision_Artificial_Linea), calculado sobre vw_calidad_sin_doble_conteo para garantizar consistencia con producción.
+	measure 'Alertas Vision Artificial' = SUM('vw_calidad_sin_doble_conteo'[conteo_alertas_vision_artificial])
+		formatString: #,##0
+		displayFolder: 04. Calidad & Visión Artificial
+		lineageTag: 30a4f60a-7749-4c91-8d60-80b1ea290d78
+
+	column _
+		isHidden
+		lineageTag: 3acdbd8b-fecb-4b1e-9234-a710ed60a4e6
+		isNameInferred
+		sourceColumn: [_]
+
+	partition _Medidas_KPI = calculated
+		mode: import
+		source = ROW("_", BLANK())
+

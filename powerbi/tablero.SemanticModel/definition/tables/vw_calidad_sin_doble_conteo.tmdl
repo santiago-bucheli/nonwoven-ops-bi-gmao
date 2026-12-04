@@ -1,0 +1,212 @@
+table vw_calidad_sin_doble_conteo
+	lineageTag: 741e398f-adb9-430e-801c-77133982988e
+
+	column id_of
+		dataType: string
+		lineageTag: 0878c85d-24f7-4b99-a541-6995f0d04ced
+		summarizeBy: none
+		sourceColumn: id_of
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6fdf4f12-1766-4e68-be5b-04794b442f51
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variation
+			isDefault
+			relationship: a0efc25b-8b44-4cf1-af51-c3467c7397c9
+			defaultHierarchy: LocalDateTable_b26344d3-675e-49c4-8fe5-c175b8e4ee13.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: c1bfcabb-b8fe-42c7-9155-02f5f250d606
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_maquina
+		dataType: string
+		lineageTag: 841c7806-11be-4cab-9a7c-2f9a6ba9bf63
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_maquina
+		dataType: string
+		lineageTag: 47f9ef4d-79dd-4dbf-b2c6-860847fc2fbe
+		summarizeBy: none
+		sourceColumn: nombre_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_producto
+		dataType: string
+		lineageTag: 8926902d-c204-4a08-8da0-49bf558394cb
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: 2770fb9d-6cf2-49c4-919e-4a23ff304026
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column familia
+		dataType: string
+		lineageTag: e54caac5-2a15-4c58-93ad-ec93e532ff72
+		summarizeBy: none
+		sourceColumn: familia
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_fibra_reciclada
+		dataType: double
+		formatString: 0
+		lineageTag: c9fc553a-0369-45bc-b090-ac6ab0af8624
+		summarizeBy: sum
+		sourceColumn: pct_fibra_reciclada
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_planificado_h
+		dataType: double
+		formatString: 0
+		lineageTag: a444c672-73cd-4b11-a054-d92bf4ce01d2
+		summarizeBy: sum
+		sourceColumn: tiempo_planificado_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_operativo_h
+		dataType: double
+		formatString: 0
+		lineageTag: 13e647db-b95d-472a-a6d0-a7919acbe9eb
+		summarizeBy: sum
+		sourceColumn: tiempo_operativo_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_buena
+		dataType: double
+		formatString: 0
+		lineageTag: 7b61aafe-ac99-4b2f-9f30-e187ee947f6d
+		summarizeBy: sum
+		sourceColumn: cantidad_buena
+
+		annotation SummarizationSetBy = Automatic
+
+	column merma_scrap
+		dataType: double
+		formatString: 0
+		lineageTag: 3697e290-bc3e-43e8-8c96-ee105cc363fb
+		summarizeBy: sum
+		sourceColumn: merma_scrap
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_merma_eur
+		dataType: double
+		formatString: 0
+		lineageTag: 2244e861-b750-4e36-b7de-8c017e6c926c
+		summarizeBy: sum
+		sourceColumn: coste_merma_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	column causa_merma
+		dataType: string
+		lineageTag: 1695ac9e-b9c8-4835-b42c-03a2870ad60d
+		summarizeBy: none
+		sourceColumn: causa_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column entrega_a_tiempo
+		dataType: int64
+		formatString: 0
+		lineageTag: 7de7b95c-67bb-454f-9811-711313e3f5cf
+		summarizeBy: sum
+		sourceColumn: entrega_a_tiempo
+
+		annotation SummarizationSetBy = Automatic
+
+	column conteo_defectos
+		dataType: int64
+		formatString: 0
+		lineageTag: fd1d2740-8930-452f-8b1d-5d9bd30c0368
+		summarizeBy: sum
+		sourceColumn: conteo_defectos
+
+		annotation SummarizationSetBy = Automatic
+
+	column flag_con_incidencia
+		dataType: int64
+		formatString: 0
+		lineageTag: 9113570e-f350-4805-b4c4-d6e8e14d067f
+		summarizeBy: sum
+		sourceColumn: flag_con_incidencia
+
+		annotation SummarizationSetBy = Automatic
+
+	column flag_alerta_vision_artificial
+		dataType: int64
+		formatString: 0
+		lineageTag: fe69151f-fc52-4422-9f27-da58b2fc57c4
+		summarizeBy: sum
+		sourceColumn: flag_alerta_vision_artificial
+
+		annotation SummarizationSetBy = Automatic
+
+	column conteo_alertas_vision_artificial
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a72ed07-a2de-40ab-bae7-93a3ea2b9330
+		summarizeBy: sum
+		sourceColumn: conteo_alertas_vision_artificial
+
+		annotation SummarizationSetBy = Automatic
+
+	column flag_defecto_critico
+		dataType: int64
+		formatString: 0
+		lineageTag: 07d3e088-07ce-4367-b08d-a4c162e34b7e
+		summarizeBy: sum
+		sourceColumn: flag_defecto_critico
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_afectadas_calidad
+		dataType: double
+		formatString: 0
+		lineageTag: 9acaf481-85d8-45d0-8adb-98ae246f5ac3
+		summarizeBy: sum
+		sourceColumn: unidades_afectadas_calidad
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_calidad_sin_doble_conteo = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\vw_calidad_sin_doble_conteo.csv"),[Delimiter=",", Columns=22, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"id_of", type text}, {"fecha", type date}, {"turno", type text}, {"cod_maquina", type text}, {"nombre_maquina", type text}, {"cod_producto", type text}, {"nombre_producto", type text}, {"familia", type text}, {"pct_fibra_reciclada", type number}, {"tiempo_planificado_h", type number}, {"tiempo_operativo_h", type number}, {"cantidad_buena", type number}, {"merma_scrap", type number}, {"coste_merma_eur", type number}, {"causa_merma", type text}, {"entrega_a_tiempo", Int64.Type}, {"conteo_defectos", Int64.Type}, {"flag_con_incidencia", Int64.Type}, {"flag_alerta_vision_artificial", Int64.Type}, {"conteo_alertas_vision_artificial", Int64.Type}, {"flag_defecto_critico", Int64.Type}, {"unidades_afectadas_calidad", type number}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

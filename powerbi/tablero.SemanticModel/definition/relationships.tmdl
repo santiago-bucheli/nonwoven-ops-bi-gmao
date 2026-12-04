@@ -1,0 +1,90 @@
+relationship c03156d7-a801-4204-a3b7-bcc778356689
+	joinOnDateBehavior: datePartOnly
+	fromColumn: clean_incidencias_calidad.fecha_deteccion
+	toColumn: LocalDateTable_56d441b9-8295-49a7-88bc-15c0f50a23a3.Date
+
+relationship AutoDetected_a9f1e52e-5fce-4108-87d5-7ae43ce1d4e2
+	fromColumn: clean_incidencias_calidad.cod_maquina
+	toColumn: clean_maestros_maquinas.cod_maquina
+
+relationship AutoDetected_b173e343-3d5d-4b7d-b1c3-b19997f58f37
+	fromColumn: clean_incidencias_calidad.cod_producto
+	toColumn: clean_maestros_productos.cod_producto
+
+relationship fb03c444-b99a-4e6c-820c-93e789ab5f64
+	joinOnDateBehavior: datePartOnly
+	fromColumn: clean_ordenes_fabricacion.fecha
+	toColumn: LocalDateTable_5dee65bb-5deb-490d-a6b2-784237b47afb.Date
+
+relationship AutoDetected_4a2c4ae3-6ed8-42fa-b13a-5165cafb54e0
+	fromColumn: clean_ordenes_fabricacion.cod_maquina
+	toColumn: clean_maestros_maquinas.cod_maquina
+
+relationship AutoDetected_0e356816-8fcc-45cf-9acf-6ca0246be603
+	fromColumn: clean_ordenes_fabricacion.cod_producto
+	toColumn: clean_maestros_productos.cod_producto
+
+relationship 54f7eb15-7862-47b2-a8b3-16757b089425
+	joinOnDateBehavior: datePartOnly
+	fromColumn: clean_ordenes_trabajo_gmao.fecha_inicio
+	toColumn: LocalDateTable_b20c7d93-c755-4e74-87aa-c33d2fa6ff3a.Date
+
+relationship 92708c2e-0fbe-4062-890e-941b335487f9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: clean_ordenes_trabajo_gmao.fecha_fin
+	toColumn: LocalDateTable_82a9ab11-c347-41bd-8068-4eb5899494bb.Date
+
+relationship AutoDetected_b9d53e4a-d9c1-4865-b4b8-9de78e564e93
+	fromColumn: clean_ordenes_trabajo_gmao.cod_maquina
+	toColumn: clean_maestros_maquinas.cod_maquina
+
+relationship a0efc25b-8b44-4cf1-af51-c3467c7397c9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: vw_calidad_sin_doble_conteo.fecha
+	toColumn: LocalDateTable_b26344d3-675e-49c4-8fe5-c175b8e4ee13.Date
+
+relationship AutoDetected_ee3ef5a1-bfbf-4ee6-907c-6e4c5311a4ff
+	fromColumn: vw_calidad_sin_doble_conteo.cod_maquina
+	toColumn: clean_maestros_maquinas.cod_maquina
+
+relationship AutoDetected_74ceea06-717b-4906-89a4-0faf9d0392c2
+	fromColumn: vw_calidad_sin_doble_conteo.cod_producto
+	toColumn: clean_maestros_productos.cod_producto
+
+relationship AutoDetected_3e6a19ce-1032-48f3-8a44-1b93d17c46a1
+	fromColumn: vw_gmao_fiabilidad_activos.cod_maquina
+	toColumn: clean_maestros_maquinas.cod_maquina
+
+relationship f6060b80-130a-46bf-a43a-63f47361218c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: vw_oee_diario_maquina.fecha
+	toColumn: LocalDateTable_2d041ce8-cd43-445b-84dd-35a99cbdfc3f.Date
+
+relationship AutoDetected_cd83ef09-cc2d-4ba2-b8cc-241ef3f94d27
+	fromColumn: vw_oee_diario_maquina.cod_maquina
+	toColumn: clean_maestros_maquinas.cod_maquina
+
+relationship AutoDetected_7af39c39-fc87-4edb-b7fd-9e6a9594fa42
+	fromColumn: vw_oee_diario_maquina.cod_producto
+	toColumn: clean_maestros_productos.cod_producto
+
+relationship Rel_OF_Calendario
+	fromColumn: clean_ordenes_fabricacion.fecha
+	toColumn: Dim_Calendario.Date
+
+relationship Rel_GMAO_Calendario
+	fromColumn: clean_ordenes_trabajo_gmao.fecha_inicio_dia
+	toColumn: Dim_Calendario.Date
+
+relationship Rel_Calidad_Calendario
+	fromColumn: vw_calidad_sin_doble_conteo.fecha
+	toColumn: Dim_Calendario.Date
+
+relationship Rel_Incidencias_Calendario
+	fromColumn: clean_incidencias_calidad.fecha_deteccion
+	toColumn: Dim_Calendario.Date
+
+relationship Rel_OEE_Calendario
+	fromColumn: vw_oee_diario_maquina.fecha
+	toColumn: Dim_Calendario.Date
+

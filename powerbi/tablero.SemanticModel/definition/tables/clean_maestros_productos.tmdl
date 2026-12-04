@@ -1,0 +1,66 @@
+table clean_maestros_productos
+	lineageTag: c5c478fc-af8c-4dec-acfb-b7000024449d
+
+	column cod_producto
+		dataType: string
+		lineageTag: 40587e66-ff17-462c-a3a1-133721c03f2d
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: 42fde0ae-b074-4ee6-95b7-a2e9d0e0f122
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column familia
+		dataType: string
+		lineageTag: 091b7da7-1153-45fa-8de9-62c835ed4633
+		summarizeBy: none
+		sourceColumn: familia
+
+		annotation SummarizationSetBy = Automatic
+
+	column gramaje_gsm
+		dataType: int64
+		formatString: 0
+		lineageTag: 52f1b8ac-7908-46ae-9ef6-af4edbce1c3a
+		summarizeBy: sum
+		sourceColumn: gramaje_gsm
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_fibra_reciclada
+		dataType: double
+		formatString: 0
+		lineageTag: 4e19bb24-f809-4390-9e2c-3da85ea5b2ba
+		summarizeBy: sum
+		sourceColumn: pct_fibra_reciclada
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_estandar_eur
+		dataType: double
+		formatString: 0
+		lineageTag: 894a91f4-5b41-422a-91b7-92b3e4af6021
+		summarizeBy: sum
+		sourceColumn: coste_estandar_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clean_maestros_productos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\clean_maestros_productos.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"cod_producto", type text}, {"nombre_producto", type text}, {"familia", type text}, {"gramaje_gsm", Int64.Type}, {"pct_fibra_reciclada", type number}, {"coste_estandar_eur", type number}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

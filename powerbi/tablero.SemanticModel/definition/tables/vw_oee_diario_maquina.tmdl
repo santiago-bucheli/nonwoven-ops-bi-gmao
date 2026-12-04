@@ -1,0 +1,221 @@
+table vw_oee_diario_maquina
+	lineageTag: 229c810c-3f64-43db-8883-7e5868369c4f
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 08016d4e-51ec-429f-92b4-928a750b71b9
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variation
+			isDefault
+			relationship: f6060b80-130a-46bf-a43a-63f47361218c
+			defaultHierarchy: LocalDateTable_2d041ce8-cd43-445b-84dd-35a99cbdfc3f.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: 84fc3012-91b9-4f52-99b2-e582ef8b2318
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_maquina
+		dataType: string
+		lineageTag: a0ea96eb-0823-40b7-8303-04e931330d0e
+		summarizeBy: none
+		sourceColumn: cod_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_maquina
+		dataType: string
+		lineageTag: 173a1993-24c7-4ea2-921f-7bf566084fca
+		summarizeBy: none
+		sourceColumn: nombre_maquina
+
+		annotation SummarizationSetBy = Automatic
+
+	column seccion
+		dataType: string
+		lineageTag: 9933f857-7e73-4f48-a715-c7400959fd81
+		summarizeBy: none
+		sourceColumn: seccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: dd36b7ce-b1c3-4ae9-8689-6386296ca25d
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_producto
+		dataType: string
+		lineageTag: 9c1f4399-ffc6-4e76-b6cd-4c3091c5270d
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: a49e3d19-5f8c-4349-a424-e73ad5b78d79
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column familia
+		dataType: string
+		lineageTag: f4e84b22-62f3-4b88-9051-83a2c49cf64a
+		summarizeBy: none
+		sourceColumn: familia
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_fibra_reciclada
+		dataType: double
+		formatString: 0
+		lineageTag: 31f81b2f-b257-412e-8683-d48f2b4c0d96
+		summarizeBy: sum
+		sourceColumn: pct_fibra_reciclada
+
+		annotation SummarizationSetBy = Automatic
+
+	column num_ofs
+		dataType: int64
+		formatString: 0
+		lineageTag: cce7b206-d966-442d-8870-143b55871b55
+		summarizeBy: sum
+		sourceColumn: num_ofs
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_planificado_h
+		dataType: double
+		formatString: 0
+		lineageTag: a52b5938-270d-4aed-bfad-2b7354c6898c
+		summarizeBy: sum
+		sourceColumn: tiempo_planificado_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_operativo_h
+		dataType: double
+		formatString: 0
+		lineageTag: 568cedc0-794e-4f43-b4d3-d29b3a64b834
+		summarizeBy: sum
+		sourceColumn: tiempo_operativo_h
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_buena
+		dataType: double
+		formatString: 0
+		lineageTag: b233180e-19be-4faf-9623-133b02aa6e51
+		summarizeBy: sum
+		sourceColumn: cantidad_buena
+
+		annotation SummarizationSetBy = Automatic
+
+	column merma_scrap
+		dataType: double
+		formatString: 0
+		lineageTag: 0a2027e1-2c74-41cf-845d-3febb7f93fd5
+		summarizeBy: sum
+		sourceColumn: merma_scrap
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_total
+		dataType: double
+		formatString: 0
+		lineageTag: ef96569b-a66a-4dab-9802-4d97943339a1
+		summarizeBy: sum
+		sourceColumn: cantidad_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column disponibilidad
+		dataType: double
+		formatString: 0
+		lineageTag: 0cd2493d-7560-46d7-8c4a-caf2b560bf7f
+		summarizeBy: sum
+		sourceColumn: disponibilidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column rendimiento
+		dataType: double
+		formatString: 0
+		lineageTag: daabe0fb-862d-4750-8f66-5ceafbbd07d9
+		summarizeBy: sum
+		sourceColumn: rendimiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column calidad
+		dataType: double
+		formatString: 0
+		lineageTag: 171341f8-314d-43c6-9321-3363a074f10e
+		summarizeBy: sum
+		sourceColumn: calidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column oee
+		dataType: double
+		formatString: 0
+		lineageTag: 982b0d08-09e1-4c97-97c2-e79becef6ab7
+		summarizeBy: sum
+		sourceColumn: oee
+
+		annotation SummarizationSetBy = Automatic
+
+	column tasa_merma_pct
+		dataType: double
+		formatString: 0
+		lineageTag: 2f5fb3ca-0407-4381-8b76-9565643f668c
+		summarizeBy: sum
+		sourceColumn: tasa_merma_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column coste_merma_eur
+		dataType: double
+		formatString: 0
+		lineageTag: 7e5d87ea-33dd-4f57-926b-09d36c943f47
+		summarizeBy: sum
+		sourceColumn: coste_merma_eur
+
+		annotation SummarizationSetBy = Automatic
+
+	column entrega_a_tiempo_pct
+		dataType: double
+		formatString: 0
+		lineageTag: e61f2e2f-fee4-420f-bf72-6fa9acde697d
+		summarizeBy: sum
+		sourceColumn: entrega_a_tiempo_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_oee_diario_maquina = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Proyectos\nonwoven-ops-bi-gmao\data\clean_exports\vw_oee_diario_maquina.csv"),[Delimiter=",", Columns=23, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"fecha", type date}, {"turno", type text}, {"cod_maquina", type text}, {"nombre_maquina", type text}, {"seccion", type text}, {"criticidad", type text}, {"cod_producto", type text}, {"nombre_producto", type text}, {"familia", type text}, {"pct_fibra_reciclada", type number}, {"num_ofs", Int64.Type}, {"tiempo_planificado_h", type number}, {"tiempo_operativo_h", type number}, {"cantidad_buena", type number}, {"merma_scrap", type number}, {"cantidad_total", type number}, {"disponibilidad", type number}, {"rendimiento", type number}, {"calidad", type number}, {"oee", type number}, {"tasa_merma_pct", type number}, {"coste_merma_eur", type number}, {"entrega_a_tiempo_pct", type number}}, "en-US")
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+
